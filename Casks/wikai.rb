@@ -6,25 +6,25 @@ cask "wikai" do
     end
   end
 
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
-      sha256 "132a673c79597270d8c8b76ce2ce4bcdb62871e42158592ac65317cf08a4d29a"
+      sha256 "43b58cdda70501c2b74fc65ac9ace118fe27bcb9714f877a43f415d1afb32d4a"
       url "https://github.com/PillowPillow/wikai/releases/download/v#{version}/wikai_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "dee6b95cd15cb72deaafa563bbaadb3167c965142be211d7deb4ba111347a230"
+      sha256 "16208895ab82e24d61585efa301dca195131ef30922a1f6b074efa0ac6c99f7d"
       url "https://github.com/PillowPillow/wikai/releases/download/v#{version}/wikai_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6626e9e343c5962750af41bbc50c8cdebdd77404ab83f287e03580593e188d99"
+      sha256 "7427f51e11a85180e601b77640d24f64a385474ab5c641eeb88dd0d3c33d03b4"
       url "https://github.com/PillowPillow/wikai/releases/download/v#{version}/wikai_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c8a871064d9fe521e8626ea4e778714004fba15b7cf28c5f184b2d426b514f15"
+      sha256 "718504d7937d36fb66b32c6ad9e8d2e4ca8c8a8e1e9817a8fac44f9ca3e7d198"
       url "https://github.com/PillowPillow/wikai/releases/download/v#{version}/wikai_#{version}_linux_amd64.tar.gz"
     end
   end
