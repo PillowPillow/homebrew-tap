@@ -6,25 +6,25 @@ cask "den" do
     end
   end
 
-  version "2.6.1"
+  version "2.7.0"
 
   on_macos do
     on_arm do
-      sha256 "f450f823bb6614db967bcb9a7323997d107d33e50f214b1997cece975564a42d"
+      sha256 "ddc03d8ee0fd3f948e792d99c8d1dcb99213273a2fab95c745f5ede23fd2eba8"
       url "https://github.com/PillowPillow/den/releases/download/v#{version}/den_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "753eb3b3fdec47a5e1826f94c4bd0969ac519d8f4bc75addf5b7965db6654673"
+      sha256 "0fdac7269f4395c7b2251bd7c5d34dd985e763836eb0d651dcce0b4cc306567d"
       url "https://github.com/PillowPillow/den/releases/download/v#{version}/den_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1a9982e65506d572243c72bfc27c61a7d4af665b04603567a1eb64b3b2baf66e"
+      sha256 "bb589ee72d47f1684652cdd9a70e74767533f62592b4eb54dbe804144bf194ac"
       url "https://github.com/PillowPillow/den/releases/download/v#{version}/den_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8f0eb90e0fa6752ff4ad43dcab0f383ea4dc43bb7e4f2e932745447d96ce896e"
+      sha256 "8597464189c5f3b65084b79d433dfe0da9a5d5793fd1e9b347261fe0b224bbfb"
       url "https://github.com/PillowPillow/den/releases/download/v#{version}/den_#{version}_linux_amd64.tar.gz"
     end
   end
