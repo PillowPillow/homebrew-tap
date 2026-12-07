@@ -1,6 +1,6 @@
 cask "teashot" do
-  version "1.1.1"
-  sha256 "5d64820f7f0669a1d9e3a332e2e3eff97b18f31598ebc54de0fe29bfa036f1f8"
+  version "1.2.0"
+  sha256 "26041fafd5c173345dbe2e87f6ff4f87bb0d4fc5b5339a4a550a501941d12759"
 
   url "https://github.com/PillowPillow/tea-shot/releases/download/v#{version}/TeaShot.zip"
   name "TeaShot"
@@ -15,6 +15,7 @@ cask "teashot" do
   depends_on macos: :sonoma
 
   app "TeaShot.app"
+  binary "#{appdir}/TeaShot.app/Contents/Resources/teashot"
 
   # TeaShot is not notarized: Gatekeeper blocks the first launch while the quarantine attribute is set.
   postflight_steps do
@@ -23,5 +24,8 @@ cask "teashot" do
 
   uninstall quit: "io.github.pillowpillow.teashot"
 
-  zap trash: "~/Library/Containers/io.github.pillowpillow.teashot"
+  zap trash: [
+    "~/Library/Application Support/TeaShot",
+    "~/Library/Containers/io.github.pillowpillow.teashot",
+  ]
 end
