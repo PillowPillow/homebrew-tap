@@ -1,6 +1,6 @@
 cask "teashot" do
-  version "1.2.0"
-  sha256 "26041fafd5c173345dbe2e87f6ff4f87bb0d4fc5b5339a4a550a501941d12759"
+  version "1.3.0"
+  sha256 "974daee8103bd8f4fe4383bff692d39b9004693d256700cbfcee1e1678e4ee84"
 
   url "https://github.com/PillowPillow/tea-shot/releases/download/v#{version}/TeaShot.zip"
   name "TeaShot"
